@@ -1215,6 +1215,15 @@
     "all_day": false
   },
   {
+    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
+    "start": "2026-11-30T19:00:00+01:00",
+    "end": "2026-11-30T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
     "title": "Funtainment \u2013 Friday Night Magic: Modern",
     "start": "2026-12-04T17:00:00+01:00",
     "end": "2026-12-04T20:00:00+01:00",
@@ -1239,15 +1248,6 @@
     "location": "FUNtainment M\u00fcnchen",
     "url": "https://www.funtainment.de",
     "description": "Buche Deinen Platz f\u00fcr dieses Event",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
-    "start": "2026-11-30T19:00:00+01:00",
-    "end": "2026-11-30T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
     "all_day": false
   },
   {
@@ -1281,6 +1281,15 @@
     "title": "Deck & Dice \u2013 Friday Night Modern 18.30",
     "start": "2026-12-04T19:00:00+01:00",
     "end": "2026-12-04T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
+    "start": "2026-12-07T19:00:00+01:00",
+    "end": "2026-12-07T22:00:00+01:00",
     "location": "Deck & Dice Munich",
     "url": "https://www.dd-munich.de",
     "description": "",
@@ -1341,21 +1350,21 @@
     "all_day": true
   },
   {
-    "title": "Fanfinity \u2013 Magic Spotlight: Nauctis",
-    "start": "2027-03-12T00:00:00",
-    "end": "2027-03-15T00:00:00",
-    "location": "Online",
-    "url": "https://www.fanfinity.gg/event/magic-spotlight-nauctis-zagreb/",
-    "description": "Event von Fanfinity: Magic Spotlight: Nauctis\nhttps://www.fanfinity.gg/event/magic-spotlight-nauctis-zagreb/",
-    "all_day": true
-  },
-  {
     "title": "Fanfinity \u2013 CommandFest Zagreb 2027",
     "start": "2027-03-12T00:00:00",
     "end": "2027-03-15T00:00:00",
     "location": "Online",
     "url": "https://www.fanfinity.gg/event/commandfest-zagreb-2027/",
     "description": "Event von Fanfinity: CommandFest Zagreb 2027\nhttps://www.fanfinity.gg/event/commandfest-zagreb-2027/",
+    "all_day": true
+  },
+  {
+    "title": "Fanfinity \u2013 Magic Spotlight: Nauctis",
+    "start": "2027-03-12T00:00:00",
+    "end": "2027-03-15T00:00:00",
+    "location": "Online",
+    "url": "https://www.fanfinity.gg/event/magic-spotlight-nauctis-zagreb/",
+    "description": "Event von Fanfinity: Magic Spotlight: Nauctis\nhttps://www.fanfinity.gg/event/magic-spotlight-nauctis-zagreb/",
     "all_day": true
   },
   {
@@ -1428,33 +1437,6 @@
     "location": "Countdown Spielewelt Landsberg",
     "url": "https://countdown-spielewelt.de/event/monatliches-magic-legacy-turnier-v2wegzd/2027-02-28/",
     "description": "Casual Schweizer System Proxys erlaubt Max. Teilnehmer 64 , es werden bis 16 Teilnehmer 4 Runden, 17-32 5 Runden und 33-64 6 Runden gespielt. Nach der H\u00e4lfte der gespielten Runden [\u2026]",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
-    "start": "2026-12-07T19:00:00+01:00",
-    "end": "2026-12-07T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
-    "start": "2026-12-14T19:00:00+01:00",
-    "end": "2026-12-14T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
-    "start": "2026-12-21T19:00:00+01:00",
-    "end": "2026-12-21T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
     "all_day": false
   },
   {
@@ -1542,6 +1524,24 @@
     "title": "Deck & Dice \u2013 After Work Premodern 19:00 Uhr",
     "start": "2026-12-24T19:00:00+01:00",
     "end": "2026-12-24T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
+    "start": "2026-12-14T19:00:00+01:00",
+    "end": "2026-12-14T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
+    "start": "2026-12-21T19:00:00+01:00",
+    "end": "2026-12-21T22:00:00+01:00",
     "location": "Deck & Dice Munich",
     "url": "https://www.dd-munich.de",
     "description": "",

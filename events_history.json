@@ -1233,12 +1233,12 @@
     "all_day": false
   },
   {
-    "title": "Funtainment \u2013 Friday Night Magic: Modern",
-    "start": "2026-12-04T17:00:00+01:00",
-    "end": "2026-12-04T20:00:00+01:00",
-    "location": "FUNtainment M\u00fcnchen",
-    "url": "https://www.funtainment.de",
-    "description": "Buche Deinen Platz f\u00fcr dieses Event",
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2026-12-02T19:00:00+01:00",
+    "end": "2026-12-02T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
     "all_day": false
   },
   {
@@ -1257,15 +1257,6 @@
     "location": "FUNtainment M\u00fcnchen",
     "url": "https://www.funtainment.de",
     "description": "Buche Deinen Platz f\u00fcr dieses Event",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Legacy",
-    "start": "2026-12-02T19:00:00+01:00",
-    "end": "2026-12-02T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
     "all_day": false
   },
   {
@@ -1314,6 +1305,15 @@
     "all_day": false
   },
   {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2026-12-16T19:00:00+01:00",
+    "end": "2026-12-16T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
     "title": "Deck & Dice \u2013 After Work Standard - 19:00 Uhr",
     "start": "2026-12-28T19:00:00+01:00",
     "end": "2026-12-28T22:00:00+01:00",
@@ -1332,21 +1332,21 @@
     "all_day": false
   },
   {
-    "title": "Fanfinity \u2013 CommandFest Lille 2027",
-    "start": "2027-01-08T00:00:00",
-    "end": "2027-01-11T00:00:00",
-    "location": "Online",
-    "url": "https://www.fanfinity.gg/event/commandfest-lille-2027/",
-    "description": "Event von Fanfinity: CommandFest Lille 2027\nhttps://www.fanfinity.gg/event/commandfest-lille-2027/",
-    "all_day": true
-  },
-  {
     "title": "Fanfinity \u2013 Magic Spotlight: Star Trek",
     "start": "2027-01-08T00:00:00",
     "end": "2027-01-11T00:00:00",
     "location": "Online",
     "url": "https://www.fanfinity.gg/event/magic-spotlight-star-trek/",
     "description": "Event von Fanfinity: Magic Spotlight: Star Trek\nhttps://www.fanfinity.gg/event/magic-spotlight-star-trek/",
+    "all_day": true
+  },
+  {
+    "title": "Fanfinity \u2013 CommandFest Lille 2027",
+    "start": "2027-01-08T00:00:00",
+    "end": "2027-01-11T00:00:00",
+    "location": "Online",
+    "url": "https://www.fanfinity.gg/event/commandfest-lille-2027/",
+    "description": "Event von Fanfinity: CommandFest Lille 2027\nhttps://www.fanfinity.gg/event/commandfest-lille-2027/",
     "all_day": true
   },
   {
@@ -1449,42 +1449,6 @@
     "all_day": false
   },
   {
-    "title": "Deck & Dice \u2013 After Work Legacy",
-    "start": "2026-12-09T19:00:00+01:00",
-    "end": "2026-12-09T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Legacy",
-    "start": "2026-12-16T19:00:00+01:00",
-    "end": "2026-12-16T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Legacy",
-    "start": "2026-12-23T19:00:00+01:00",
-    "end": "2026-12-23T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
-    "all_day": false
-  },
-  {
-    "title": "Deck & Dice \u2013 After Work Legacy",
-    "start": "2026-12-30T19:00:00+01:00",
-    "end": "2026-12-30T22:00:00+01:00",
-    "location": "Deck & Dice Munich",
-    "url": "https://www.dd-munich.de",
-    "description": "",
-    "all_day": false
-  },
-  {
     "title": "Deck & Dice \u2013 After Work Premodern 19:00 Uhr",
     "start": "2026-12-10T19:00:00+01:00",
     "end": "2026-12-10T22:00:00+01:00",
@@ -1542,6 +1506,24 @@
     "title": "Deck & Dice \u2013 After Work Modern - 19:00 Uhr",
     "start": "2026-12-22T19:00:00+01:00",
     "end": "2026-12-22T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2026-12-23T19:00:00+01:00",
+    "end": "2026-12-23T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2026-12-30T19:00:00+01:00",
+    "end": "2026-12-30T22:00:00+01:00",
     "location": "Deck & Dice Munich",
     "url": "https://www.dd-munich.de",
     "description": "",

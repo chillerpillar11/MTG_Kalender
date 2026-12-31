@@ -1440,6 +1440,15 @@
     "all_day": false
   },
   {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-01-13T19:00:00+01:00",
+    "end": "2027-01-13T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
     "title": "Deck & Dice \u2013 Friday Night Modern 18.30",
     "start": "2027-01-15T19:00:00+01:00",
     "end": "2027-01-15T22:00:00+01:00",
@@ -3243,6 +3252,456 @@
     "title": "Deck & Dice \u2013 Friday Night Standard 18.30",
     "start": "2027-12-24T19:00:00+01:00",
     "end": "2027-12-24T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-01-20T19:00:00+01:00",
+    "end": "2027-01-20T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-01-27T19:00:00+01:00",
+    "end": "2027-01-27T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-02-03T19:00:00+01:00",
+    "end": "2027-02-03T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-02-10T19:00:00+01:00",
+    "end": "2027-02-10T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-02-17T19:00:00+01:00",
+    "end": "2027-02-17T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-02-24T19:00:00+01:00",
+    "end": "2027-02-24T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-03-03T19:00:00+01:00",
+    "end": "2027-03-03T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-03-10T19:00:00+01:00",
+    "end": "2027-03-10T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-03-17T19:00:00+01:00",
+    "end": "2027-03-17T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-03-24T19:00:00+01:00",
+    "end": "2027-03-24T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-03-31T19:00:00+02:00",
+    "end": "2027-03-31T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-04-07T19:00:00+02:00",
+    "end": "2027-04-07T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-04-14T19:00:00+02:00",
+    "end": "2027-04-14T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-04-21T19:00:00+02:00",
+    "end": "2027-04-21T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-04-28T19:00:00+02:00",
+    "end": "2027-04-28T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-05-05T19:00:00+02:00",
+    "end": "2027-05-05T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-05-12T19:00:00+02:00",
+    "end": "2027-05-12T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-05-19T19:00:00+02:00",
+    "end": "2027-05-19T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-05-26T19:00:00+02:00",
+    "end": "2027-05-26T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-06-02T19:00:00+02:00",
+    "end": "2027-06-02T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-06-09T19:00:00+02:00",
+    "end": "2027-06-09T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-06-16T19:00:00+02:00",
+    "end": "2027-06-16T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-06-23T19:00:00+02:00",
+    "end": "2027-06-23T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-06-30T19:00:00+02:00",
+    "end": "2027-06-30T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-07-07T19:00:00+02:00",
+    "end": "2027-07-07T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-07-14T19:00:00+02:00",
+    "end": "2027-07-14T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-07-21T19:00:00+02:00",
+    "end": "2027-07-21T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-07-28T19:00:00+02:00",
+    "end": "2027-07-28T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-08-04T19:00:00+02:00",
+    "end": "2027-08-04T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-08-11T19:00:00+02:00",
+    "end": "2027-08-11T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-08-18T19:00:00+02:00",
+    "end": "2027-08-18T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-08-25T19:00:00+02:00",
+    "end": "2027-08-25T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-09-01T19:00:00+02:00",
+    "end": "2027-09-01T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-09-08T19:00:00+02:00",
+    "end": "2027-09-08T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-09-15T19:00:00+02:00",
+    "end": "2027-09-15T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-09-22T19:00:00+02:00",
+    "end": "2027-09-22T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-09-29T19:00:00+02:00",
+    "end": "2027-09-29T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-10-06T19:00:00+02:00",
+    "end": "2027-10-06T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-10-13T19:00:00+02:00",
+    "end": "2027-10-13T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-10-20T19:00:00+02:00",
+    "end": "2027-10-20T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-10-27T19:00:00+02:00",
+    "end": "2027-10-27T22:00:00+02:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-11-03T19:00:00+01:00",
+    "end": "2027-11-03T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-11-10T19:00:00+01:00",
+    "end": "2027-11-10T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-11-17T19:00:00+01:00",
+    "end": "2027-11-17T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-11-24T19:00:00+01:00",
+    "end": "2027-11-24T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-12-01T19:00:00+01:00",
+    "end": "2027-12-01T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-12-08T19:00:00+01:00",
+    "end": "2027-12-08T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-12-15T19:00:00+01:00",
+    "end": "2027-12-15T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-12-22T19:00:00+01:00",
+    "end": "2027-12-22T22:00:00+01:00",
+    "location": "Deck & Dice Munich",
+    "url": "https://www.dd-munich.de",
+    "description": "",
+    "all_day": false
+  },
+  {
+    "title": "Deck & Dice \u2013 After Work Legacy",
+    "start": "2027-12-29T19:00:00+01:00",
+    "end": "2027-12-29T22:00:00+01:00",
     "location": "Deck & Dice Munich",
     "url": "https://www.dd-munich.de",
     "description": "",
